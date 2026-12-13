@@ -1,0 +1,16 @@
+{
+  "name": "osumare-backend-assignment",
+  "version": "1.0.0",
+  "description": "Task Management REST API - Backend Assignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
